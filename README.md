@@ -4,7 +4,7 @@
 
 ## 🚀 在线使用（推荐）
 
-直接打开：**https://<你的用户名>.github.io/person-words/**
+直接打开：**https://sky1249.github.io/person-words/**
 
 手机/平板浏览器打开后 → 菜单 → 「添加到主屏幕」，就能像 App 一样用。
 
@@ -13,7 +13,7 @@
 在网页里点「下载 APK」，或直接访问：
 
 ```
-https://<你的用户名>.github.io/person-words/need-words.apk
+https://sky1249.github.io/person-words/need-words.apk
 ```
 
 > 鸿蒙 4.2 兼容安卓 APK；若是纯血鸿蒙 NEXT（HarmonyOS 5+）请用网页版。
